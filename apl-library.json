@@ -1,20 +1,20 @@
 {
-  "name": "polling2",
-  "package": "polling2",
-  "version": "1.0.0",
-  "title": "مكتبة polling2 — مكتبة polling2 للغة APL للغة APL",
-  "description": "مكتبة polling2 للغة APL. كلمات عربية للغة APL تلف حزمة polling2.",
-  "entry": "polling2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "polling2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "polling2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-polling2"
+ "name": "polling2",
+ "package": "polling2",
+ "version": "1.0.0",
+ "title": "مكتبة polling2 للغة APL",
+ "description": "مكتبة polling2 للغة APL. كلمات عربية للغة APL تلف حزمة polling2.",
+ "entry": "polling2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "polling2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "polling2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-polling2"
 }
