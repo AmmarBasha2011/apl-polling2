@@ -3,7 +3,7 @@
  "package": "polling2",
  "version": "1.0.0",
  "title": "مكتبة polling2 للغة APL",
- "description": "مكتبة polling2 للغة APL. كلمات عربية للغة APL تلف حزمة polling2.",
+ "description": "إعادة المحاولة بالاستقصاء الدوري بأسماء عربية: الشروط والاستثناءات والمهل.",
  "entry": "polling2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
